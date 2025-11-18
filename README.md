@@ -31,15 +31,6 @@ This package is fully tested with **testthat**, achieving \>90% test
 coverage, and passes all **R CMD check** tests with zero errors,
 warnings, or notes.
 
-## Installation
-
-To install the development version directly from GitHub:
-
-``` r
-# install.packages("pak")
-pak::pak("ppandiri/Homework6")
-```
-
 ## Example
 
 Below is a basic usage example demonstrating creation, arithmetic, and
