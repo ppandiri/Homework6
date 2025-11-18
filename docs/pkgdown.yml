@@ -1,0 +1,8 @@
+pandoc: '3.4'
+pkgdown: 2.2.0
+pkgdown_sha: ~
+articles: {}
+last_built: 2025-11-18T16:01Z
+urls:
+  reference: https://ppandiri.github.io/Homework6/reference
+  article: https://ppandiri.github.io/Homework6/articles
